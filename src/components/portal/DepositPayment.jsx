@@ -225,6 +225,10 @@ export default function DepositPayment({ onboarding, advanceStep, refetch }) {
                 <span className="font-medium text-foreground">Reference:</span>{" "}
                 Your name + room code
               </p>
+              <p className="font-medium text-foreground pt-1">
+                {BANK_DETAILS.note}. Overseas or non-SGD transfers are not
+                accepted; without a local account, pay by card below.
+              </p>
             </div>
 
             <form onSubmit={handleBankSubmit} className="space-y-3">
